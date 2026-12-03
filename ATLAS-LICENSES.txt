@@ -1,0 +1,22 @@
+BodyParts3D, © The Database Center for Life Science.
+Source: BodyParts3D 3.0, https://doi.org/10.18908/lsdba.nbdc00837-000 and
+https://github.com/Kevin-Mattheus-Moerman/BodyParts3D
+Intermediate derivative: https://github.com/yamz8/human-body-simulator/blob/main/public/models/anatomy-organs.glb
+Source Git blob d5f7d6a76463f8967d6c186a61743bf3cfff6854
+Source notices: https://github.com/yamz8/human-body-simulator/blob/main/public/THIRD_PARTY_NOTICES.md
+License: Creative Commons Attribution-ShareAlike 2.1 Japan;
+https://creativecommons.org/licenses/by-sa/2.1/jp/legalcode
+Our organ-atlas.mesh derivative is also distributed under CC BY-SA 2.1 Japan.
+Changes: Draco decoded offline; geometry simplified and regrouped; surfaces reoriented
+and approximately aligned to a separate surface model; normals and colors regenerated.
+This derived organ subset is not complete and must not be used for measurements or diagnosis.
+
+Open3Dmodel contributors / Open Anatomy lineage.
+Source: https://anatomytool.org/open3dmodel-create
+Intermediate derivative: https://github.com/yamz8/human-body-simulator/blob/main/public/models/overview-skeleton.glb
+Source Git blob e5f25f84690b8997c05039c2d53c123a8065a143
+License: Creative Commons Attribution-ShareAlike 4.0 International;
+https://creativecommons.org/licenses/by-sa/4.0/legalcode
+Our bone-atlas.mesh is an adaptation under CC BY-SA 4.0, simplified and regrouped
+as regional bone samples. Some paired meshes use the source's right-side specimen only.
+This is a partial educational view, not an individual's anatomy.
